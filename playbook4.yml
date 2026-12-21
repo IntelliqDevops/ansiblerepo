@@ -1,0 +1,9 @@
+---
+- name: Clone a remote git repo into all the servers
+  hosts: all
+  tasks:
+    - name: Clone a git repo
+      git:
+        repo: https://github.com/IntelliqDevops/maven.git
+        dest: /tmp/mygit
+...

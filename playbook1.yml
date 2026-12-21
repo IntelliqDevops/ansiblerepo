@@ -1,0 +1,14 @@
+---
+- name: Create a user on all the servers
+  hosts: all
+  tasks:
+   - name: User creation
+     user:
+       name: anu
+       password: intelliqit
+       uid: 6789
+       comment: "a normal user"
+       shell: /bin/bash
+       home: /tmp/anu
+
+...

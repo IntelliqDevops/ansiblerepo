@@ -1,0 +1,12 @@
+---
+- name: Create a file and change the owner,group owner and persmissions
+  hosts: all
+  tasks:
+    - name: Create file
+      file:
+        name: /tmp/file1
+        state: touch
+        mode: 750
+        owner: anu
+        group: ubuntu
+...
