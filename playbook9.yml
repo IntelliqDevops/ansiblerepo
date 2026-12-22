@@ -1,0 +1,10 @@
+---
+- name: Install docker
+  hosts: all
+  tasks:
+    - name: Docker installation
+      apt:
+        name: docker.io
+        state: present
+        update_cache: yes
+...

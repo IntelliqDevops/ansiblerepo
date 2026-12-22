@@ -1,0 +1,10 @@
+---
+- name: Install tree on all the servers
+  hosts: all
+  tasks:
+    - name: Install tree
+      yum:
+        name: tree
+        state: present
+        update_cache: yes
+
