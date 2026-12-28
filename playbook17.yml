@@ -1,0 +1,13 @@
+---
+- name: Implementing host scope variables
+  hosts: 34.219.34.152 
+  tasks:
+    - name: User creation 
+      user:
+        name: "{{a}}"
+        password: "{{b}}"
+        home: "{{c}}"
+        uid: "{{d}}"
+        comment: "{{e}}"
+        shell: "{{f}}"
+...

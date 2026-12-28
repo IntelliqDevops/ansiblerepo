@@ -1,0 +1,20 @@
+---
+- name: Create multiple users and copy files into users home dirs
+  hosts: all
+  tasks:
+    - name: Create multiple users
+      user:
+        name: "{{item.a}}"
+        password: "{{item.b}}"
+        home: "{{item.c}}"
+      loop:
+        - {a: Raju,b: intelliqit,c: /home/Raju}
+        - {a: Rani,b: intelliqit,c: /tmp/Rani}
+    - name: copy files into user hom dirs
+      copy:
+        src: "{{item.a}}"
+        dest: "{{item.b}}"
+      loop:
+        - {a: /etc/passwd,b: /home/Raju}
+        - {a: /etc/group,b: /tmp/Rani}
+...
