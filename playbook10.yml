@@ -17,7 +17,7 @@
         state: restarted
     - name: Check apache response on server1
       uri:
-        url: http://172.31.7.251
+        url: http://172.31.27.59
         status_code: 200
     - name: Check apache response on server2
       uri:
